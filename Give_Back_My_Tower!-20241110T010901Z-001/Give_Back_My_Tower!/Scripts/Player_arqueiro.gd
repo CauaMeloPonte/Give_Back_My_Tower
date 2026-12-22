@@ -170,7 +170,7 @@ func cone_shot(animation_name = "triptychShot"):
 		# Adicionar a flecha à cena
 		get_tree().current_scene.call_deferred("add_child", MagicAtk)
 
-Sfunc explosive_arrow(count: int = 3, delay: float = 0.3, animation_name = "explosiveArrow"):
+func explosive_arrow(count: int = 3, delay: float = 0.3, animation_name = "explosiveArrow"):
 	if is_inicial_scene:
 		return
 		
