@@ -5,7 +5,7 @@ var door_choice = 0
 
 
 #Player atual
-var playerDir = "res://Scenes/player.tscn"
+var playerDir = "res://Scenes/Player_guerreiro.tscn"
 var has_archer = false
 
 #armadura

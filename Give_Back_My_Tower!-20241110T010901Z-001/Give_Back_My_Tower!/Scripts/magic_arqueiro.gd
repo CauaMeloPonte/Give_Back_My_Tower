@@ -10,10 +10,9 @@ var direction: Vector2 = Vector2.RIGHT:
 		direction = value
 		rotation = direction.angle()
 
-
 func _physics_process(delta):
 	position += speed * direction * delta
-	 
+
 func play(animation_name = "triptychShot"):
 	$AnimatedSprite2D.play(animation_name)
 	
@@ -28,9 +27,6 @@ func _on_body_entered(body):
 		elif $AnimatedSprite2D.animation == "explosiveArrow":
 			explosion()
 			body.hurtIce()
-		elif $AnimatedSprite2D.animation == "DarkSkull":
-			body.hurtDark()
-			queue_free()
 		else:
 			body.hurt()
 		
